@@ -5,6 +5,8 @@ description: "Jeffrey Emanuel's multi-agent implementation workflow using NTM, A
 
 # Agent Swarm Workflow — Parallel Implementation
 
+*This is the free version from June 2026. The current one is [multi-agent-swarm-workflow](https://jeffreys-skills.md/skills/multi-agent-swarm-workflow?utm_source=github&utm_medium=skill_file&utm_campaign=agent-swarm-workflow), and [vibing-with-ntm](https://jeffreys-skills.md/skills/vibing-with-ntm?utm_source=github&utm_medium=skill_file&utm_campaign=agent-swarm-workflow) covers a swarm that is already running: stalled panes, rate limits, work that stops closing. Both are part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=agent-swarm-workflow), a paid collection by the same author.*
+
 > **Core Insight:** Every agent is fungible and a generalist. They all use the same base model and read the same AGENTS.md. Simply telling one it's a "frontend agent" doesn't make it better at frontend.
 >
 > The swarm is distributed, robust, and self-organizing through Agent Mail and Beads.

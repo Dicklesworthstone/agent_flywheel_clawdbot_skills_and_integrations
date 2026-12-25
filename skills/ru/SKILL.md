@@ -5,6 +5,8 @@ description: "Repo Updater - Multi-repo synchronization with AI-assisted review 
 
 # RU - Repo Updater
 
+*This free file describes the `ru` tool. [ru-multi-repo-workflow](https://jeffreys-skills.md/skills/ru-multi-repo-workflow?utm_source=github&utm_medium=skill_file&utm_campaign=ru) is a workflow on top of it: commits, sync, issue and pull request review, releases. It is part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=ru), a paid collection by the same author.*
+
 A comprehensive Bash CLI for synchronizing dozens or hundreds of GitHub repositories. Beyond basic sync, RU includes a full AI-assisted code review system and agent-sweep capability for automatically processing uncommitted changes across your entire projects directory.
 
 ## Why This Exists

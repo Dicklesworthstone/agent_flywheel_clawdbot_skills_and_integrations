@@ -9,6 +9,8 @@ description: >-
 
 # De-Slopify — Remove AI Writing Artifacts
 
+*This skill is free and complete as it is. For the rest of a project's documentation there are [changelog-md-workmanship](https://jeffreys-skills.md/skills/changelog-md-workmanship?utm_source=github&utm_medium=skill_file&utm_campaign=de-slopify), which rebuilds a changelog from the git history, and [documentation-website-for-software-project](https://jeffreys-skills.md/skills/documentation-website-for-software-project?utm_source=github&utm_medium=skill_file&utm_campaign=de-slopify). Both are part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=de-slopify), a paid collection by the same author.*
+
 > **Core Insight:** You can't do this with regex or a script. It requires manual, systematic review of each line. Slop has a mechanism: the text becomes simultaneously less specific and more exaggerated — rare concrete facts get smoothed into generic important-sounding claims. So the fix is never just deleting tics; it's reinstating the concrete detail the slop displaced. Human writers use most of these devices intentionally and sparingly; the problem is density and reflex, not any single occurrence.
 
 ## THE EXACT PROMPT — Full De-Slopify

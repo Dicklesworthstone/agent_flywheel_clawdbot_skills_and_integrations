@@ -5,6 +5,8 @@ description: "Find opportunities to improve web application code using TanStack 
 
 # TanStack Integration — Strategic Library Adoption
 
+*This is the free version from March 2026. The current one, [tanstack](https://jeffreys-skills.md/skills/tanstack?utm_source=github&utm_medium=skill_file&utm_campaign=tanstack-integration), adds worked examples and a guide to each library. It is part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=tanstack-integration), a paid collection by the same author.*
+
 > **Philosophy:** Avoid "man with a hammer syndrome" (to whom everything appears as a nail). Start vanilla, then strategically adopt TanStack where it provides clear benefits.
 >
 > **Timing:** Use this AFTER your app is already working pretty well in vanilla Next.js/React/Tailwind.

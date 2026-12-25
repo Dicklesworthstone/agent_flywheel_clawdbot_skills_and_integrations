@@ -10,6 +10,8 @@ description: >-
 
 # Planning Workflow — The Foundation of Agentic Development
 
+*This skill is free and complete as it is. Before the plan comes [idea-wizard](https://jeffreys-skills.md/skills/idea-wizard?utm_source=github&utm_medium=skill_file&utm_campaign=planning-workflow), which finds what is worth building, and after it [reality-check-for-project](https://jeffreys-skills.md/skills/reality-check-for-project?utm_source=github&utm_medium=skill_file&utm_campaign=planning-workflow), which compares the project with its plan. Both are part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=planning-workflow), a paid collection by the same author.*
+
 > **Core Philosophy:** "Planning tokens are a lot fewer and cheaper than implementation tokens."
 >
 > The models are far smarter when reasoning about a detailed plan that fits within their context window. This is the key insight behind spending 80%+ of time on planning.

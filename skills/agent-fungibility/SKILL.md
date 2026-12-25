@@ -5,6 +5,8 @@ description: "The philosophy and practical benefits of agent fungibility in mult
 
 # Agent Fungibility — The Key to Scalable Agent Swarms
 
+*This is the free version from June 2026. The current one, [agent-fungibility-philosophy](https://jeffreys-skills.md/skills/agent-fungibility-philosophy?utm_source=github&utm_medium=skill_file&utm_campaign=agent-fungibility), adds recovery from agent failures and the use with the other flywheel tools. It is part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=agent-fungibility), a paid collection by the same author.*
+
 > **Core Principle:** "Fungibility bestows a LOT of really good properties automatically in a computer system."
 >
 > YOU are the bottleneck. Be the clockwork deity to your agent swarms: design a beautiful and intricate machine, set it running, and then move on to the next project.

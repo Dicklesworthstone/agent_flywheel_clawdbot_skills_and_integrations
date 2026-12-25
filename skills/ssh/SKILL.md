@@ -10,6 +10,8 @@ description: >-
 
 # SSH — Secure Remote Access
 
+*This skill is free and complete as it is. When the machine you reach is slow or out of disk, there is [system-performance-remediation](https://jeffreys-skills.md/skills/system-performance-remediation?utm_source=github&utm_medium=skill_file&utm_campaign=ssh), part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=ssh), a paid collection by the same author.*
+
 > **Core Capability:** Secure shell connections, key management, tunneling, and file transfers.
 
 ---

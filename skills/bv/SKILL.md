@@ -5,6 +5,8 @@ description: "Beads Viewer - Graph-aware triage engine for Beads projects. Compu
 
 # BV - Beads Viewer
 
+*This is the free version from March 2026. The current one, [beads-bv](https://jeffreys-skills.md/skills/beads-bv?utm_source=github&utm_medium=skill_file&utm_campaign=bv), adds recipes and a reference for the commands and the metrics. It is part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=bv), a paid collection by the same author.*
+
 A graph-aware triage engine for Beads projects (`.beads/beads.jsonl`). Computes 9 graph metrics, generates execution plans, and provides deterministic recommendations. Human TUI for browsing; robot flags for AI agents.
 
 ## Why BV vs Raw Beads

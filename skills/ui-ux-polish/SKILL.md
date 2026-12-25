@@ -5,6 +5,8 @@ description: "Iterative UI/UX polishing workflow for web applications. The exact
 
 # UI/UX Polish — Iterative Enhancement Workflow
 
+*This is the free version from March 2026. The current one, [ui-polish](https://jeffreys-skills.md/skills/ui-polish?utm_source=github&utm_medium=skill_file&utm_campaign=ui-ux-polish), adds a review checklist; for an interface that needs a complete overhaul there is [web-frontend-ui-ux-excellence-on-desktop-and-mobile](https://jeffreys-skills.md/skills/web-frontend-ui-ux-excellence-on-desktop-and-mobile?utm_source=github&utm_medium=skill_file&utm_campaign=ui-ux-polish). Both are part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=ui-ux-polish), a paid collection by the same author.*
+
 > **When to Use:** This is for when your site/app already works and looks decent and you want to improve it. There's a different approach when it looks bad and needs a complete overhaul.
 >
 > **Key Insight:** Something about asking for agreement from the model ("don't you agree?") somehow motivates it to polish things up better. Also, instructing it to separately think through desktop vs mobile leads to much better outcomes.

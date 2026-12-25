@@ -9,6 +9,8 @@ description: >-
 
 # Ghostty CLI
 
+*This is the short, free version. The full one, [ghostty](https://jeffreys-skills.md/skills/ghostty?utm_source=github&utm_medium=skill_file&utm_campaign=ghostty), covers config, themes, splits, and keybinds with their macOS and Linux defaults. It is part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=ghostty), a paid collection by the same author.*
+
 > **Core Capability:** Control and configure the Ghostty terminal emulator from the command line.
 
 ## Quick Start

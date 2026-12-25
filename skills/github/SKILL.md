@@ -5,6 +5,8 @@ description: "GitHub CLI - manage repositories, issues, pull requests, actions, 
 
 # GitHub CLI Skill
 
+*This is the free version from January 2026. The current one, [gh-cli](https://jeffreys-skills.md/skills/gh-cli?utm_source=github&utm_medium=skill_file&utm_campaign=github), adds workflows and a reference for `gh api`. It is part of [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_medium=skill_file&utm_campaign=github), a paid collection by the same author.*
+
 Use the `gh` CLI to interact with GitHub repositories and services.
 
 ## Authentication
