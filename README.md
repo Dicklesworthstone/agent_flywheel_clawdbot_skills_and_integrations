@@ -33,6 +33,11 @@ Skills are markdown files that teach Clawdbot (a multi-surface AI assistant by P
 
 When you enable a skill, Clawdbot can intelligently use that tool to accomplish tasks across WhatsApp, Telegram, iMessage, web, and voice interfaces.
 
+### More skills
+
+The skills here are free. [Jeffrey's Skills.md](https://jeffreys-skills.md/?utm_source=github&utm_campaign=agent_flywheel_clawdbot_skills_and_integrations) is a paid collection by the same author: more than 150
+skills for Claude Code, Codex and other coding agents.
+
 ## Skills Included
 
 ### Dicklesworthstone Stack (Agentic Coding Tools)
